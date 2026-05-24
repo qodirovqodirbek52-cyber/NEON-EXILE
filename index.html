@@ -1,0 +1,63 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NEON EXILE</title>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <canvas id="game"></canvas>
+
+  <!-- HUD -->
+
+  <div class="hud">
+
+    <div class="logo">NEON EXILE</div>
+
+    <div class="stats">
+      <div>❤️ HP: <span id="hp">100</span></div>
+      <div>🔥 HEAT: <span id="heat">0</span>%</div>
+      <div>⚡ LEVEL: <span id="level">1</span></div>
+      <div>💀 SCORE: <span id="score">0</span></div>
+      <div>🏆 RECORD: <span id="record">0</span></div>
+    </div>
+
+  </div>
+
+  <!-- MOBILE -->
+
+  <div class="mobile-controls">
+
+    <div class="joystick" id="joystick">
+      <div class="stick" id="stick"></div>
+    </div>
+
+    <button id="shootBtn">FIRE</button>
+
+  </div>
+
+  <!-- START -->
+
+  <div class="overlay" id="overlay">
+
+    <h1>NEON EXILE</h1>
+
+    <p>
+      WASD / JOYSTICK = MOVE <br>
+      CLICK / FIRE = SHOOT
+    </p>
+
+    <button id="startBtn">
+      START GAME
+    </button>
+
+  </div>
+
+  <script src="game.js"></script>
+
+</body>
+</html>
